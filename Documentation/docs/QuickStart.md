@@ -6,6 +6,21 @@ The example code provided in this quick start guide is for educational and demon
 
 If you've just updated the package, it is recommended to check the [*changelogs*](https://github.com/Uralstech/UDownloadManager/releases) for information on breaking changes.
 
+### Gradle Template Setup
+
+Since this package aims to use the latest stable version of core KTX, your app's launcher must be compiled against API level 37 or higher:
+
+- Under Player -> Publishing Settings, check "Custom Main Gradle Template" and "Custom Launcher Gradle Template" if they are unchecked.
+- Open the `launcherTemplate.gradle` file created in Assets -> Plugins -> Android, and change this line:
+```gradle
+compileSdk **APIVERSION**
+```
+to
+```gradle
+compileSdk 37
+```
+- Make the same change in `mainTemplate.gradle`
+
 ## Sample
 
 This sample demonstrates how an app can download Gemma 4 E2B at runtime and used with UAI.LiteRTLM.

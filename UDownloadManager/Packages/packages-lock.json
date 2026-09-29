@@ -22,13 +22,6 @@
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
-    "com.uralstech.uai.litertlm": {
-      "version": "2.1.0-preview.7",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://package.openupm.com"
-    },
     "com.uralstech.udownloadmanager": {
       "version": "file:com.uralstech.udownloadmanager",
       "depth": 0,
