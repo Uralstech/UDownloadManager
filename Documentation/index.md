@@ -11,7 +11,7 @@ A Unity package for using Android's DownloadManager.
 
 ## Installation
 
-This package was designed for Unity 6.0 and above. Built and tested in Unity 6.6.
+This package was designed for Unity 6.0 and above. Built and tested in Unity 6.7.
 
 # [OpenUPM](#tab/openupm)
 
