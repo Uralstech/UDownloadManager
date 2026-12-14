@@ -1,14 +1,17 @@
 # Quick Start
 
-The example code provided in this quick start guide is for educational and demonstration purposes only. It may not represent best practices for production use. This quick start was last updated for **UDownloadManager v1.0.0-preview.1**.
+The example code provided in this quick start guide is for educational and demonstration purposes only. It may not represent best practices for production use. This quick start was last updated for **UDownloadManager v1.0.1**.
 
 ## Breaking Changes Notice
 
 If you've just updated the package, it is recommended to check the [*changelogs*](https://github.com/Uralstech/UDownloadManager/releases) for information on breaking changes.
 
-### Gradle Template Setup
+## Gradle Template Setup
 
-Since this package aims to use the latest stable version of core KTX, your app's launcher must be compiled against API level 37 or higher:
+> [!NOTE] 
+> If you're on Unity 6.7+, you can set the "Compile API Level" setting in Player Settings -> Other Settings -> Identification to Android 17 or higher and skip this step.
+
+Since this package aims to use the latest stable version of core KTX, your app must be compiled against API level 37 or higher:
 
 - Under Player -> Publishing Settings, check "Custom Main Gradle Template" and "Custom Launcher Gradle Template" if they are unchecked.
 - Open the `launcherTemplate.gradle` file created in Assets -> Plugins -> Android, and change this line:

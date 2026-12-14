@@ -3,7 +3,7 @@
   "displayName": "UDownloadManager",
   "description": "A Unity package for using Android's DownloadManager.",
   "keywords": [],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "6000.0",
   "hideInEditor": false,
   "documentationUrl": "https://uralstech.github.io/UDownloadManager/",
